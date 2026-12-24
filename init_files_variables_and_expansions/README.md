@@ -9,3 +9,9 @@
 - 6-create_local_variable: creates the local variable BEST
 - 7-create_global_variable: creates the global variable BEST
 - 8-true_knowledge: prints 128 plus the value of TRUEKNOWLEDGE
+- 9-divide_and_rule: prints POWER divided by DIVIDE
+- 10-love_exponent_breath: prints BREATH to the power LOVE
+- 11-binary_to_decimal: converts BINARY from base 2 to base 10
+- 12-combinations: prints all two-letter combinations except oo
+- 13-print_float: prints NUM with two decimal places
+- 14-decimal_to_hexadecimal: converts DECIMAL from base 10 to base 16
