@@ -14,3 +14,6 @@
 - 11-directories_permissions: adds execute to all subdirectories
 - 12-directory_permissions: creates my_dir with mode 751
 - 13-change_group: changes the group of hello to school
+- 14-change_owner_and_group: changes owner to vincent and group to staff for everything in the directory
+- 15-symbolic_link_permissions: changes owner and group of the symbolic link _hello
+- 16-if_only: changes the owner of hello to vincent only if guillaume owns it
